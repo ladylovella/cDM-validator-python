@@ -1,0 +1,5 @@
+HCPCS,Revenue Code,Description
+A123,0270,Sample service
+A124,0450,Another sample
+A123,0270,Duplicate HCPCS code test
+B999,00X0,Invalid revenue code test
